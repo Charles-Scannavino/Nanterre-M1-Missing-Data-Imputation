@@ -91,3 +91,7 @@ Two final imputed datasets are preserved for inspection. No quantitative accurac
 ## Credits and usage
 
 Academic coursework by Charles Scannavino, completed at Université Paris Nanterre in 2024. The project is provided for educational and portfolio purposes. No blanket open-source or data license is asserted; third-party materials and datasets remain subject to their respective rights and terms.
+
+## Architecture and portable reproduction
+
+See the [architecture and reproduction guide](docs/ARCHITECTURE.md), [Python dependencies](requirements.txt) and [non-overwriting execution wrapper](scripts/run_imputation.py). The reviewed final script imputes categorical department affiliation and uses KNN classification with 45 neighbors. See the guide for limitations of the original encoding and evaluation. Historical files remain unchanged.
