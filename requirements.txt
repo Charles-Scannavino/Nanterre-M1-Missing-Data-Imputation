@@ -1,0 +1,8 @@
+# Direct third-party imports in the historical final script and experiments.
+# Versions are intentionally unpinned pending a validated clean-environment run.
+pandas
+numpy
+scikit-learn
+scipy
+xlsxwriter
+matplotlib
